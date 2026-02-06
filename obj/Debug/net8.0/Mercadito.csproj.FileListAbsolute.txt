@@ -1,0 +1,14 @@
+C:\Mercadito\bin\Debug\net8.0\Mercadito.exe
+C:\Mercadito\bin\Debug\net8.0\Mercadito.deps.json
+C:\Mercadito\bin\Debug\net8.0\Mercadito.runtimeconfig.json
+C:\Mercadito\bin\Debug\net8.0\Mercadito.dll
+C:\Mercadito\bin\Debug\net8.0\Mercadito.pdb
+C:\Mercadito\obj\Debug\net8.0\Mercadito.GeneratedMSBuildEditorConfig.editorconfig
+C:\Mercadito\obj\Debug\net8.0\Mercadito.AssemblyInfoInputs.cache
+C:\Mercadito\obj\Debug\net8.0\Mercadito.AssemblyInfo.cs
+C:\Mercadito\obj\Debug\net8.0\Mercadito.csproj.CoreCompileInputs.cache
+C:\Mercadito\obj\Debug\net8.0\Mercadito.dll
+C:\Mercadito\obj\Debug\net8.0\refint\Mercadito.dll
+C:\Mercadito\obj\Debug\net8.0\Mercadito.pdb
+C:\Mercadito\obj\Debug\net8.0\Mercadito.genruntimeconfig.cache
+C:\Mercadito\obj\Debug\net8.0\ref\Mercadito.dll
